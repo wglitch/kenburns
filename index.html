@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bildspel</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app" aria-label="Bildspel">
+      <section class="stage" id="stage">
+        <canvas class="slide slide-a" id="slideA" aria-hidden="true"></canvas>
+        <canvas class="slide slide-b" id="slideB" aria-hidden="true"></canvas>
+
+        <div class="empty-state" id="emptyState">
+          <div class="empty-inner">
+            <h1>Bildspel</h1>
+            <p>Välj bilder eller en mapp och låt dem fylla skärmen med mjuk rörelse.</p>
+            <div class="picker-row">
+              <label class="button primary">
+                Välj bilder
+                <input id="fileInput" type="file" accept="image/*" multiple>
+              </label>
+              <label class="button">
+                Välj mapp
+                <input id="folderInput" type="file" accept="image/*" multiple webkitdirectory>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="control-dock" id="controlDock">
+          <div class="topbar" id="topbar">
+            <div class="controls">
+              <button id="prevButton" type="button" title="Föregående bild" aria-label="Föregående bild">‹</button>
+              <button id="nextButton" type="button" title="Nästa bild" aria-label="Nästa bild">›</button>
+              <button id="fullscreenButton" type="button" title="Helskärm" aria-label="Helskärm">Helskärm</button>
+            </div>
+          </div>
+
+        </div>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
